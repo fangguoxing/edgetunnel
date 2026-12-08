@@ -1,3 +1,4 @@
+# Production branch: worker-obf-cf817463 (obfuscated _worker.js)
 # Fork local config: worker name and KV namespace set for own account
 # Logs enabled via dashboard Observability on 2026-12-08
 name = "cf817463"
