@@ -1,3 +1,4 @@
+# Fork local config: worker name and KV namespace set for own account
 name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
