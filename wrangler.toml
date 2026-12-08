@@ -1,6 +1,6 @@
 # Fork local config: worker name and KV namespace set for own account
 # Logs enabled via dashboard Observability on 2026-12-08
-name = "edgetunnel"
+name = "edt619283"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
