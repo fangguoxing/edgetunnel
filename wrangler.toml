@@ -6,9 +6,3 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "c1764d0b366c4178af0590e1b66f046f"
-
-
-
-
-
-
